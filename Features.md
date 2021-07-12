@@ -25,5 +25,5 @@ For example, swords can have a maximum of 2 plates while pickaxes can have a max
 
 The more Iridium Plates you add to your tools, the stronger they get. They also have a different texture depending on how many plates are applied.
 
-![Iridium-Plated Netherite Armor](https://imgur.com/3rUHGFm)
+![Iridium-Plated Netherite Armor](https://i.imgur.com/3rUHGFm.png)
 
