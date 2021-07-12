@@ -1,6 +1,5 @@
-# Features
+# Iridium
 
-## Iridium
 Iridium Ore can be found anywhere in the overworld below y=15. (This is temporary.)
 
 ![Iridium Ore](https://i.imgur.com/1rcHzWe.png)
