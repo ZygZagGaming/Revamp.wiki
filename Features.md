@@ -3,7 +3,7 @@
 ## Iridium
 Iridium Ore can be found anywhere in the overworld below y=15. (This is temporary.)
 
-![Iridium Ore](https://i.imgur.com/QyZST85.png)
+![Iridium Ore](https://i.imgur.com/1rcHzWe.png)
 
 When mined, it drops a Raw Iridium item (and more with fortune). 
 
