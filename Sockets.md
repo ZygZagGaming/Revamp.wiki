@@ -12,9 +12,13 @@ To remove a socket gem from a tool, just put the tool in a crafting table. You g
 
 # Socket Gems
 Diamond
+
 Emerald
+
 Amethyst
+
 Skeleton Skull
+
 Wither Skeleton Skull
 
 
