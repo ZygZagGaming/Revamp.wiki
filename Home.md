@@ -1,4 +1,4 @@
-# Welcome to the Revamp wiki! (SUPER OUTDATED!)
+# Welcome to the Revamp wiki!
 
 ### What is Revamp?
 Revamp is a vanilla+ mod aiming to expand on vanilla's concepts while adding more unique content.
